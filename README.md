@@ -15,7 +15,7 @@ $$\color{#f2a49a} wingstt $$ $$\color{#5E6283} on $$ $$\color{#f2a49a} discord $
 
 ![](https://i.postimg.cc/6p3SDtF0/687-Sem-Titulo-20260810175904.png) 
 
-[Rentry](https://rentry.co/4edd) &emsp; [Carrd](https://ble3ed.carrd.co)
+[Rentry](https://rentry.co/4edd) &emsp; [Carrd](https://ble3ed.carrd.co) &emsp; [Spotify](https://open.spotify.com/s/zbKn6RE) 
 
 <p align="center">
 
