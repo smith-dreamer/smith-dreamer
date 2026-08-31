@@ -1,8 +1,7 @@
 
 <div align="center">
 
-![profileviews](https://hitscounter.dev/api/hit?url=lovecounter&label=lovers&icon=person-hearts&color=%23f2a49a&message=&style=flat&tz=UTC
-)
+![profileviews](https://hitscounter.dev/api/hit?url=lovers&label=lovers&icon=star-half&color=%23de81a9&message=&style=plastic&tz=UTC)
 
 ![](https://i.postimg.cc/bvmWcvKZ/Screenshot-20260831-173743-removebg-preview-feathered.png) 
 
