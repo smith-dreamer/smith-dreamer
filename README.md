@@ -1,25 +1,40 @@
 
 <div align="center">
 
-![profileviews](https://hitscounter.dev/api/hit?url=lovers&label=lovers&icon=star-half&color=%23de81a9&message=&style=plastic&tz=UTC)
 
-![](https://i.postimg.cc/bvmWcvKZ/Screenshot-20260831-173743-removebg-preview-feathered.png) 
+  
 
-<h6 align="center">
+![](https://komarev.com/ghpvc/?username=your-github&label=Lovers&style=plastic&color=DE81A9)　 $\color{#E0AFC4}{\textsf{⠀ my}}$⠀ ⠀ $\color{#DE84AA}{\textsf{goated}}$ ⠀ ⠀ [spotify](https://open.spotify.com/s/zbKn6RE) ⠀ ⠀ $\color{#5499A1}{\textsf{!!}}$ ⠀ ⠀ 
 
-$$\color{#5399A1} going $$ $$\color{#DE81A9} under, $$ $$\color{#5399A1} rats $$
-$$\color{#DE81A9} in $$ $$\color{#5399A1} the $$ $$\color{#DE81A9} cellar $$
 
-$$\color{#5399A1} wingstt $$ $$\color{#DE81A9} on $$ $$\color{#5399A1} discord $$
+</p>
 
-![](https://i.postimg.cc/8c606msD/745-Sem-Titulo-20260831180338.png) 
 
-[Rentry](https://rentry.co/4edd) &emsp; [Carrd](https://ble3ed.carrd.co) &emsp; [Spotify](https://open.spotify.com/s/zbKn6RE) 
+<p align="center"><img width="400" src="https://i.postimg.cc/L6hQmPGR/749-Sem-Titulo-20260903165457.png" align="right" width="300" /></p>
+                                                                                                                                                          
 
-<p align="center">
 
-$$\color{#5399A1} whisper $$ $$\color{#DE81A9} to $$ $$\color{#5399A1} int $$ $$\color{#DE81A9} ... $$
 
-$$\color{#5399A1} usually $$ $$\color{#DE81A9} offtab, $$ $$\color{#5399A1} maybe $$ $$\color{#DE81A9} slow $$ $$\color{#5399A1} reply $$
 
-![](https://i.postimg.cc/2S223KTK/Screenshot-20260831-173803-removebg-preview-feathered-(1).png) 
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+
+
+$\color{#5499A1}{\textsf{⠀ ♡⠀}}$⠀ 
+$\color{#5499A1}{\textsf{.}}$
+$\color{#DE84AA}{\textsf{⠀choquen}}$ ⠀ ⠀ $\color{#E0AFC4}{\textsf{keith}}$
+<br/>
+$\color{#E0AFC4}{\textsf{⠀  whisper}}$⠀ ⠀ $\color{#5499A1}{\textsf{2}}$ ⠀ ⠀ $\color{#DE84AA}{\textsf{int}}$
+$\color{#5499A1}{\textsf{⠀  !!}}$
+<br/>
+[Rentry](https://rentry.co/4edd) 　‎　 [Carrd](https://ble3ed.carrd.co) 
+
+
+ 
+
+
+
+
+
+
+
+
