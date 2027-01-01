@@ -1,40 +1,9 @@
 
-<div align="center">
+<div id="header" align="center"> 
 
-
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31rq2vj2ywb3cujxkdpue64tkj74&cover_image=true&theme=novatorem&show_offline=false&background_color=ffffff&interchange=false&profanity=false&hide_remaster=false&bar_color=696969&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
   
-
-![](https://komarev.com/ghpvc/?username=your-github&label=Lovers&style=plastic&color=DE81A9)　 $\color{#E0AFC4}{\textsf{⠀ my}}$⠀ ⠀ $\color{#DE84AA}{\textsf{goated}}$ ⠀ ⠀ [spotify](https://open.spotify.com/s/zbKn6RE) ⠀ ⠀ $\color{#5499A1}{\textsf{!!}}$ ⠀ ⠀ 
-
-
-</p>
+<img src="https://i.postimg.cc/4dwCfv6p/872-Sem-Titulo-20270101160231.png" alt="alt text" width="300">
 
 
-<p align="center"><img width="400" src="https://i.postimg.cc/L6hQmPGR/749-Sem-Titulo-20260903165457.png" align="right" width="300" /></p>
-                                                                                                                                                          
-
-
-
-
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-
-
-$\color{#5499A1}{\textsf{⠀ ♡⠀}}$⠀ 
-$\color{#5499A1}{\textsf{.}}$
-$\color{#DE84AA}{\textsf{⠀choquen}}$ ⠀ ⠀ $\color{#E0AFC4}{\textsf{keith}}$
-<br/>
-$\color{#E0AFC4}{\textsf{⠀  whisper}}$⠀ ⠀ $\color{#5499A1}{\textsf{2}}$ ⠀ ⠀ $\color{#DE84AA}{\textsf{int}}$
-$\color{#5499A1}{\textsf{⠀  !!}}$
-<br/>
-[Rentry](https://rentry.co/4edd) 　‎　 [Carrd](https://ble3ed.carrd.co) 
-
-
- 
-
-
-
-
-
-
-
-
+[Listography](https://listography.com/9862821084)ㅤㅤ♡ㅤㅤ[Carrd](https://ble3ed.carrd.co)ㅤㅤ♡ㅤㅤ[Rentry](https://rentry.co/4edd)ㅤㅤ♡ㅤㅤ[Spotify](https://open.spotify.com/s/zbKn6RE)
